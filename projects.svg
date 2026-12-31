@@ -13,8 +13,8 @@
     <rect clip-path="url(#r)" x="0" y="0" width="384" height="6" fill="#F59E0B"/>
     <text x="28" y="56" class="k" fill="#F59E0B">CORRECTNESS</text>
     <text x="28" y="94" class="t">Payment service</text>
-    <text x="28" y="132" class="d">Never double-charges, even when</text>
-    <text x="28" y="156" class="d">banks time out and clients retry.</text>
+    <text x="28" y="132" class="d">Processes every payment exactly once,</text>
+    <text x="28" y="156" class="d">even when banks time out or clients retry.</text>
     <text x="28" y="212" class="d" fill="#74819A">Idempotency keys · ledger · retries</text>
   </g>
   <g transform="translate(408,0)">
