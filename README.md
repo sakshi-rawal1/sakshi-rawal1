@@ -3,7 +3,8 @@
 Backend engineer with 5+ years designing and owning Java microservices on AWS. I build scalable, fault-tolerant systems end to end: system design, APIs, event-driven pipelines, capacity planning and safe production rollouts.
 
 🏢 Currently on the Amazon Concessions team, working on a tier-1 refunds and replacements service.
-🛡️ Currently exploring AI security: building AI that is safe and helpful for humanity.
+
+**💼 Open to SDE2 backend roles.**
 
 ### 🚀 Highlights
 - Led the modernization of a tier-1 refunds service and took it live worldwide, region by region
@@ -22,12 +23,13 @@ Backend engineer with 5+ years designing and owning Java microservices on AWS. I
 - **Kafka-style message broker:** partitions, consumer groups and replication
 - **AI orchestrator with security guardrails:** RAG, permission-checked tools, PII redaction and evals
 
+### 🛡️ Currently exploring
+AI security, and how to build AI that is safe for humanity. If you're curious about it too, let's connect.
+
+### 🤝 Let's connect
+I'm open to **SDE2 backend roles**. Feel free to reach out about opportunities.
+
 ### 📫 Find me
 - 🌐 Portfolio: https://sakshi-rawal-backend-engineer.vercel.app
 - 💼 LinkedIn: https://www.linkedin.com/in/sakshi-rawal1998/
 - ✉️ Email: sakshi.rawal098@gmail.com
-
-### 🤝 Let's connect
-I'm open to SDE2 backend roles.
-
-I'm currently exploring AI security and how to build AI that is safe for humanity. If you're working in this space or simply curious about it, I'd be glad to connect and exchange ideas.
