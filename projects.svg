@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Side projects: payment service, Kafka-style broker, AI orchestrator with security guardrails">
+  <style>
+    .t{font:700 22px "Avenir Next","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#ECF1F8}
+    .d{font:500 15.5px "Avenir Next","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#A3B0C4}
+    .k{font:700 12px "Avenir Next","Segoe UI","Helvetica Neue",Arial,sans-serif;letter-spacing:.4px}
+  </style>
+  <defs>
+    <clipPath id="r"><rect x="0" y="0" width="384" height="250" rx="18"/></clipPath>
+    <linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121C32"/><stop offset="1" stop-color="#0E172B"/></linearGradient>
+  </defs>
+  <g>
+    <rect x="0" y="0" width="384" height="250" rx="18" fill="url(#c)" stroke="#22314F"/>
+    <rect clip-path="url(#r)" x="0" y="0" width="384" height="6" fill="#F59E0B"/>
+    <text x="28" y="56" class="k" fill="#F59E0B">CORRECTNESS</text>
+    <text x="28" y="94" class="t">Payment service</text>
+    <text x="28" y="132" class="d">Never double-charges, even when</text>
+    <text x="28" y="156" class="d">banks time out and clients retry.</text>
+    <text x="28" y="212" class="d" fill="#74819A">Idempotency keys · ledger · retries</text>
+  </g>
+  <g transform="translate(408,0)">
+    <rect x="0" y="0" width="384" height="250" rx="18" fill="url(#c)" stroke="#22314F"/>
+    <rect clip-path="url(#r)" x="0" y="0" width="384" height="6" fill="#38BDF8"/>
+    <text x="28" y="56" class="k" fill="#38BDF8">DISTRIBUTED SYSTEMS</text>
+    <text x="28" y="94" class="t">Kafka-style broker</text>
+    <text x="28" y="132" class="d">An append-only log, built from</text>
+    <text x="28" y="156" class="d">scratch, that survives a broker dying.</text>
+    <text x="28" y="212" class="d" fill="#74819A">Partitions · consumer groups · replication</text>
+  </g>
+  <g transform="translate(816,0)">
+    <rect x="0" y="0" width="384" height="250" rx="18" fill="url(#c)" stroke="#22314F"/>
+    <rect clip-path="url(#r)" x="0" y="0" width="384" height="6" fill="#34D399"/>
+    <text x="28" y="56" class="k" fill="#34D399">AI SECURITY</text>
+    <text x="28" y="94" class="t">AI orchestrator</text>
+    <text x="28" y="132" class="d">RAG and tools with guardrails, so the</text>
+    <text x="28" y="156" class="d">AI never leaks data or overreaches.</text>
+    <text x="28" y="212" class="d" fill="#74819A">Permission checks · PII redaction · evals</text>
+  </g>
+</svg>

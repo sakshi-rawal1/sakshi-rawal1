@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Sakshi Rawal, backend engineer. Open to SDE2 and Senior Software Engineer roles.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1120"/><stop offset="1" stop-color="#101A33"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.18"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E2A44" stroke-width="1"/>
+    </pattern>
+    <path id="trace" d="M90 352 H1110"/>
+  </defs>
+  <style>
+    .name{font:800 64px "Avenir Next","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#ECF1F8;letter-spacing:-1px}
+    .tag{font:500 24px "Avenir Next","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#A3B0C4}
+    .pill{font:700 17px "Avenir Next","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#0B1120}
+    .node{font:600 15px "Avenir Next","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#ECF1F8}
+    .cap{font:500 13px "Avenir Next","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#74819A}
+  </style>
+  <rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="22" fill="url(#grid)" opacity="0.55"/>
+  <rect width="1200" height="430" rx="22" fill="url(#glow)"/>
+
+  <text x="90" y="128" class="name">Sakshi Rawal</text>
+  <rect x="92" y="146" width="96" height="5" rx="2.5" fill="url(#acc)"/>
+  <text x="90" y="196" class="tag">Backend engineer · Java · AWS · 5+ years</text>
+  <text x="90" y="230" class="tag">I design fault-tolerant backends that move money safely.</text>
+
+  <rect x="90" y="256" width="452" height="40" rx="20" fill="url(#acc)"/>
+  <text x="316" y="282" text-anchor="middle" class="pill">Open to SDE2 and Senior Software Engineer roles</text>
+
+  <!-- request trace -->
+  <line x1="90" y1="352" x2="1110" y2="352" stroke="#22314F" stroke-width="3" stroke-linecap="round"/>
+  <line x1="90" y1="352" x2="1110" y2="352" stroke="url(#acc)" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 10" opacity="0.7"/>
+  <g>
+    <circle cx="90" cy="352" r="9" fill="#0B1120" stroke="#38BDF8" stroke-width="3"/>
+    <text x="90" y="384" text-anchor="middle" class="node">Request</text>
+    <circle cx="345" cy="352" r="9" fill="#0B1120" stroke="#38BDF8" stroke-width="3"/>
+    <text x="345" y="384" text-anchor="middle" class="node">Idempotency check</text>
+    <circle cx="600" cy="352" r="9" fill="#0B1120" stroke="#36C8C4" stroke-width="3"/>
+    <text x="600" y="384" text-anchor="middle" class="node">Ledger write</text>
+    <circle cx="855" cy="352" r="9" fill="#0B1120" stroke="#35CFAE" stroke-width="3"/>
+    <text x="855" y="384" text-anchor="middle" class="node">Event published</text>
+    <circle cx="1110" cy="352" r="9" fill="#0B1120" stroke="#34D399" stroke-width="3"/>
+    <text x="1110" y="384" text-anchor="middle" class="node">Refund done</text>
+  </g>
+  <circle r="6" fill="#ECF1F8">
+    <animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#trace"/></animateMotion>
+  </circle>
+  <text x="1110" y="58" text-anchor="end" class="cap">Amazon Concessions team · Hyderabad</text>
+</svg>
