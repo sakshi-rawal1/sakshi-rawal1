@@ -51,5 +51,5 @@
   <circle r="6" fill="#ECF1F8">
     <animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#trace"/></animateMotion>
   </circle>
-  <text x="1110" y="58" text-anchor="end" class="cap">Amazon Concessions team · Hyderabad</text>
+  <text x="1110" y="58" text-anchor="end" class="cap" style="font-size:15px;fill:#A3B0C4">SDE @ Amazon · Ex-Country Delight</text>
 </svg>

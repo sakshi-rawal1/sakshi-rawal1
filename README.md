@@ -12,7 +12,8 @@
 ## 👩‍💻 About me
 Backend engineer with 5+ years designing and owning Java microservices on AWS. I build scalable, fault-tolerant systems end to end: system design, APIs, event-driven pipelines, capacity planning and safe production rollouts.
 
-🏢 Currently on the **Amazon Concessions team**, working on a tier-1 refunds and replacements service.
+🏢 **SDE @ Amazon**, Concessions team: a tier-1 refunds and replacements service.<br/>
+🥛 **Ex-Country Delight**: complaint platform, chatbot and refund engine.
 
 ## 🚀 Highlights
 - 🌍 Led the modernization of a **tier-1 refunds service** and took it live worldwide, region by region
@@ -33,8 +34,11 @@ Backend engineer with 5+ years designing and owning Java microservices on AWS. I
 
 ## 🧪 Side projects
 <p align="center">
-  <a href="https://sakshi-rawal-backend-engineer.vercel.app"><img src="./projects.svg" alt="Side projects: payment service, Kafka-style broker, AI orchestrator with security guardrails" width="100%" /></a>
+  <a href="https://sakshi-rawal-backend-engineer.vercel.app/payment-service.html"><img src="./project-payment.svg" alt="Payment service with exactly-once processing: design notes" width="32%" /></a>
+  <a href="https://sakshi-rawal-backend-engineer.vercel.app/kafka-broker.html"><img src="./project-broker.svg" alt="Kafka-style message broker: design notes" width="32%" /></a>
+  <a href="https://sakshi-rawal-backend-engineer.vercel.app/ai-orchestrator.html"><img src="./project-ai.svg" alt="AI orchestrator with security guardrails: design notes" width="32%" /></a>
 </p>
+<p align="center"><sub>Click a card to open its design notes (HLD and LLD).</sub></p>
 
 ## 🛡️ Currently exploring
 AI security, and how to build AI that is safe for humanity. If you're curious about it too, let's connect.
