@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1030,50:6D28D9,100:22D3EE&height=220&section=header&text=Sakshi%20Rawal&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20SDE%20%40%20Amazon&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="Sakshi Rawal, Backend Engineer, SDE at Amazon" />
-</p>
+<a href="https://sakshi-rawal-backend-engineer.vercel.app"><img src="./header-3d.svg" width="100%" alt="Sakshi Rawal, backend engineer, SDE at Amazon"/></a>
 
 <p align="center">
   <a href="https://sakshi-rawal-backend-engineer.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Distributed+%C2%B7+event-driven+systems+in+Java;Zero-downtime+migrations+of+tier-1+services;Open+to+SDE2+%2F+Senior+SWE+roles" alt="Distributed, event-driven systems in Java. Zero-downtime migrations of tier-1 services. Open to SDE2 / Senior SWE roles." /></a>
