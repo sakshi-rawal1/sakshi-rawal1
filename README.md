@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://sakshi-rawal-backend-engineer.vercel.app">Portfolio</a> ·
-  <a href="https://sakshi-rawal-backend-engineer.vercel.app/work.html">Design docs</a> ·
-  <a href="https://sakshi-rawal-backend-engineer.vercel.app/resume.pdf">Resume</a> ·
-  <a href="https://www.linkedin.com/in/sakshi-rawal1998/">LinkedIn</a> ·
-  <a href="mailto:sakshi.rawal098@gmail.com">Email</a>
+  <a href="https://sakshi-rawal-backend-engineer.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=22D3EE" /></a>
+  <a href="https://sakshi-rawal-backend-engineer.vercel.app/work.html"><img src="https://img.shields.io/badge/Design_docs-0d1117?style=flat-square&logo=readthedocs&logoColor=22D3EE" /></a>
+  <a href="https://sakshi-rawal-backend-engineer.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-0d1117?style=flat-square&logo=readdotcv&logoColor=22D3EE" /></a>
+  <a href="https://www.linkedin.com/in/sakshi-rawal1998/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=22D3EE" /></a>
+  <a href="https://codeyes.in/u/sakshi.rawal098"><img src="https://img.shields.io/badge/DSA_profile-0d1117?style=flat-square&logo=codeforces&logoColor=22D3EE" /></a>
+  <a href="mailto:sakshi.rawal098@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=flat-square&logo=gmail&logoColor=22D3EE" /></a>
 </p>
 
 ---
@@ -28,6 +29,12 @@ Backend engineer with 5+ years building **event-driven, distributed systems** in
 - **[Payment service](https://sakshi-rawal-backend-engineer.vercel.app/payment-service.html)**: exactly-once processing with idempotency keys and a double-entry ledger
 - **[Kafka-style broker](https://sakshi-rawal-backend-engineer.vercel.app/kafka-broker.html)**: partitioned log, consumer groups, leader failover
 - **[AI orchestrator](https://sakshi-rawal-backend-engineer.vercel.app/ai-orchestrator.html)**: RAG agent with permission-checked tools and evals
+
+### DSA
+
+<a href="https://codeyes.in/u/sakshi.rawal098"><img src="./dsa-card.svg" alt="302 problems solved across LeetCode, GeeksforGeeks, InterviewBit, HackerEarth and HackerRank" width="520" /></a>
+
+<sub>Across 7 platforms, as of Jan 2027. Live numbers on <a href="https://codeyes.in/u/sakshi.rawal098">my CodEyes profile</a>.</sub>
 
 ### Stack
 
